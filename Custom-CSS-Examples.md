@@ -27,9 +27,7 @@ This severely shrinks down the item drop notifications, and make them follow the
         gap: var(--gap-size);
         min-height: unset;
         width: var(--pickup-width);
-      
-        opacity: 1;
-        
+             
         >div {
           padding: 0;
           background: none;
