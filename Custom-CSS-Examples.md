@@ -1,3 +1,13 @@
+# Information
+
+Using MoonbouncePlus, you can add custom CSS to display in the Moonbounce Portal (the game rendered on the screen)!  
+On the [MoonbouncePlus Settings Page](https://moonbounce.gg/u/@me/settings?moonbounceplus), scroll to the bottom and you will see a text area to paste custom CSS into.  
+
+If you wish to edit your CSS live in a Userstyle Editor (such as Stylus), you may need to copy your CSS from the root page to the Moonbounce element.  
+This can be achieved through another userscript I wrote to do just that, found [here](https://github.com/Jordy3D/user_____/tree/main/scripts#:~:text=Duplicate%20Styles%20to%20Shadow).
+
+# Styles
+
 Below are some examples of custom CSS that may enhance or improve your experience in Moonbounce!  
 Please feel free to create an Issue for other useful CSS you make or come across!
 
