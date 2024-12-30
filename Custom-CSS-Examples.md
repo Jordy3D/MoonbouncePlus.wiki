@@ -45,3 +45,30 @@ This severely shrinks down the item drop notifications, and make them follow the
     div[class*="_title_"] + div { display: none; }
 }
 ```
+
+## Disable Text Selection when Dragging the Window
+
+Stops the chat window from triggering text-selection when it bumps up against the sides of the page or you move too quickly.  
+This also stops elements of the page being selected in the same scenarios.  
+Selecting text in the message input, or selecting sent message text still functions as expected.
+
+| Before | After |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/a915a272-564b-44bf-9151-b15c275d07f9" alt="chrome_xoYJtAD8gQ" width="300"> | <img src="https://github.com/user-attachments/assets/70f55456-3708-4cd2-a48d-f4059d989101" alt="chrome_swuBJWot4a" width="300"> |
+
+
+```css
+/* Disable Text Selection on Drag */
+
+div[data-testid="moonbounce.extension.controlbox"] {
+  div:not(.message) {
+    &:active >* {
+      user-select: none;
+    }
+  }
+  
+  .message-content * {
+    user-select: text !important;
+  }
+}
+```
