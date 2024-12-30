@@ -2,11 +2,11 @@ Welcome to the MoonbouncePlus wiki!
 
 Below is a general overview of the features of MoonbouncePlus!
 
-## Features
+# Features
 
-### Moonbounce Portal
+## Moonbounce Portal
 
-#### Chat
+### Chat
 
 -   OSRS chat effects! Use most of the chat effects you're familiar with from OldSchool RuneScape!  
     <img src="https://github.com/Jordy3D/MoonbouncePlus/assets/19144524/33e1a56b-4c4f-462e-a7fd-794786b892f3" width=300 style="border-radius: 15px">
@@ -17,7 +17,7 @@ Below is a general overview of the features of MoonbouncePlus!
 -   Chat Notifications when the main window is not in focus
     -   Settings for controlling who to receive notifications from
 
-#### Inputs
+### Inputs
 
 -   Quick access buttons to the Marketplace, Inventory, and Directory pages
 -   Open/Close Chat keybind (default: `\` for opening, `Esc` for closing)
@@ -26,9 +26,9 @@ Below is a general overview of the features of MoonbouncePlus!
     -   WASD inputs are disabled when a text input is focused
     -   Both keybinds can be changed in the settings
 
-### Moonbounce Site
+## Moonbounce Site
 
-#### Abilities
+### Abilities
 -   Ponder for potential new crafting opportunities based on your inventory  
     <img src="https://github.com/Jordy3D/MoonbouncePlus/assets/19144524/3a386947-a633-405b-9ed4-5e3432abe4c2" width=300 style="border-radius: 15px">
 -   Appraise the value of your inventory, as well as how many items are contained within (both total and unique)  
@@ -37,7 +37,7 @@ Below is a general overview of the features of MoonbouncePlus!
 -   A link to the Moonbounce Wiki page for the currently selected item in your inventory
 -   A link to the Moonbounce Wiki page for the currently selected item's Sources
 
-#### Data
+### Data
 
 -   Items that are missing MB+ data are highlighted with a golden background  
     Please [submit it](https://github.com/Jordy3D/MoonbouncePlus/issues/new?assignees=&labels=&projects=&template=data-template.md&title=New+Data%3A+%5BITEM+NAME%5D) if the golden background is there for more than a few hours! Note, if it's a Daily Reward, I'll likely get to it naturally.  
@@ -47,5 +47,5 @@ Below is a general overview of the features of MoonbouncePlus!
     -   Ctrl+Right Click on the item's image download the image with its name formatted for the wiki
 -   Copy the info for the Marketplace page you're currently on to your clipboard
 
-#### Utilities
+### Utilities
 -   Auto-refresh on Application Error (which happens both naturally, and due to the script)
