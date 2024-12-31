@@ -1,7 +1,10 @@
 # Information
 
 Using MoonbouncePlus, you can add custom CSS to display in the Moonbounce Portal (the game rendered on the screen)!  
-On the [MoonbouncePlus Settings Page](https://moonbounce.gg/u/@me/settings?moonbounceplus), scroll to the bottom and you will see a text area to paste custom CSS into.  
+On the [MoonbouncePlus Settings Page](https://moonbounce.gg/u/@me/settings?moonbounceplus) (
+  <a href="https://moonbounce.gg/u/@me/settings?moonbounceplus">
+    <img src="https://img.shields.io/badge/Settings-orange.svg">
+  </a>), scroll to the bottom and you will see a text area to paste custom CSS into.  
 
 If you wish to edit your CSS live in a Userstyle Editor (such as Stylus), you may need to copy your CSS from the root page to the Moonbounce element.  
 This can be achieved through another userscript I wrote to do just that, found [here](https://github.com/Jordy3D/user_____/tree/main/scripts#:~:text=Duplicate%20Styles%20to%20Shadow).
@@ -15,7 +18,10 @@ Please feel free to create an Issue for other useful CSS you make or come across
 
 This severely shrinks down the item drop notifications, and make them follow the system theme.
 
-![image](https://github.com/user-attachments/assets/a8d75191-f4c4-4af1-8848-3b265c03ea35)
+<img src="https://github.com/user-attachments/assets/a8d75191-f4c4-4af1-8848-3b265c03ea35" alt="CompactNotifications" width="300">
+
+<details>
+<summary>Show CSS</summary>
 
 ```css
 /* Compact Drops */
@@ -55,6 +61,122 @@ This severely shrinks down the item drop notifications, and make them follow the
     div[class*="_title_"] + div { display: none; }
 }
 ```
+</details>
+
+## Button Bar
+
+If you have the Vertical option set in the Settings, will replace the buttons with a bar instead.  
+Some options are configurable at the top (everything with the `--` in front of it), but you likely only want to modify `--menuBarWidth`.
+
+> [!WARNING]
+> Will visually break if the Vertical setting is not enabled. Enable it here: <a href="https://moonbounce.gg/u/@me/settings?moonbounceplus"> <img src="https://img.shields.io/badge/Settings-orange.svg"> </a>
+
+| Before | After |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/f9593e19-d504-4d6e-9d5d-2893f2a9c0fb" alt="ButtonBar_Before" width="300"> | <img src="https://github.com/user-attachments/assets/4e31d272-9874-45c1-9d73-d48547358207" alt="ButtonBar_After" width="300"> |
+
+<details>
+<summary>Show CSS</summary>
+
+```css
+/* Button Bar */
+
+[id="MOONBOUNCE.PORTAL"] {
+  [data-testid="moonbounce.extension.controlbox"] {
+    --menuBarWidth: 55px;
+    --menuChatDistance: 16px;
+    --focusTagSize: 20px;
+    --iconMaxSize: 24px;
+    --mbpIconMaxSize: 20px;
+    
+    /* Move Chat Window to fix new size */
+    > div > :last-child {
+      left: calc(var(--menuBarWidth) + var(--menuChatDistance)) !important;
+    }
+    
+    /* Bar itself */
+    > div > :first-child {
+      background: var(--background-color);
+      cursor: move;
+
+      border-radius: 1em;
+      outline: 2px solid white;
+      gap: 5px !important;
+
+      > div:not(:last-child) {
+        width: var(--menuBarWidth) !important;
+        height: var(--menuBarWidth);
+      }
+
+      button {
+        border-color: #0000 !important;
+        width: var(--menuBarWidth);
+        height: var(--menuBarWidth);
+        justify-content: center;
+        align-items: center;
+
+        padding: 0.5em;
+
+        svg {
+          height: 100%;
+          max-height: var(--iconMaxSize);
+          width: 100%;
+          max-width: var(--iconMaxSize);
+        }
+      }
+
+      > div:not(:last-child), > div:not(:last-child) button {
+        border-radius: inherit;
+        border: none;
+      }
+
+      > :first-child, > :first-child button {
+        border-top-left-radius: 0 !important;
+        border-top-right-radius: 0 !important;
+        
+        min-height: var(--menuBarWidth);
+        
+        &:hover {
+          height: calc(var(--menuBarWidth) + var(--focusTagSize)) !important;
+        }
+      }    
+      
+      > :nth-child(2), > :nth-child(2) button {
+        border-bottom-left-radius: 0 !important;
+        border-bottom-right-radius: 0 !important;
+      }
+
+      #moonbounce-plus-button-container {
+        gap: 0;
+        margin: 0 !important;
+
+        .moonbounce-plus-button {
+          border: none;
+          border-radius: 0em;
+          border-top: 1px solid white;
+
+          padding: 0.5em;
+
+          width: var(--menuBarWidth);
+          height: var(--menuBarWidth);
+
+          &:not(:has(+.moonbounce-plus-button)) {
+            border-bottom: 1px solid white;
+          }
+          
+          svg {
+            height: 100%;
+            max-height: var(--mbpIconMaxSize);
+            width: 100%;
+            max-width: var(--mbpIconMaxSize);
+          }
+        }
+      }
+    }
+  }
+}
+```
+</details>
 
 ## Disable Text Selection when Dragging the Window
 
@@ -64,8 +186,10 @@ Selecting text in the message input, or selecting sent message text still functi
 
 | Before | After |
 | --- | --- |
-| <img src="https://github.com/user-attachments/assets/a915a272-564b-44bf-9151-b15c275d07f9" alt="chrome_xoYJtAD8gQ" width="300"> | <img src="https://github.com/user-attachments/assets/70f55456-3708-4cd2-a48d-f4059d989101" alt="chrome_swuBJWot4a" width="300"> |
+| <img src="https://github.com/user-attachments/assets/a915a272-564b-44bf-9151-b15c275d07f9" alt="DragFix_Before" width="300"> | <img src="https://github.com/user-attachments/assets/70f55456-3708-4cd2-a48d-f4059d989101" alt="DragFix_After" width="300"> |
 
+<details>
+<summary>Show CSS</summary>
 
 ```css
 /* Disable Text Selection on Drag */
@@ -82,3 +206,4 @@ div[data-testid="moonbounce.extension.controlbox"] {
   }
 }
 ```
+</details>
