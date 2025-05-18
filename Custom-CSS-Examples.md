@@ -320,6 +320,8 @@ I'll be working on a better solution in the future, probably implementing my own
 Make the pointer and default cursor types look like Moonbounce's cursor items!  
 Will only work in the Moonbounce app (not the site), and on this repo.
 
+<img src="https://github.com/user-attachments/assets/08f5c72e-d968-4462-91c6-1968afe22c5e" alt="Cursors" width="300">
+
 <details>
 <summary>Show CSS</summary>
 ```css  
