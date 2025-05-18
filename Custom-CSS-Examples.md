@@ -313,3 +313,22 @@ I'll be working on a better solution in the future, probably implementing my own
     }
 }
 ```
+</details>
+
+## Moonbounce Cursors
+
+Make the pointer and default cursor types look like Moonbounce's cursor items!  
+Will only work in the Moonbounce app (not the site), and on this repo.
+
+<details>
+<summary>Show CSS</summary>
+```css  
+html:has([id*="moonbounce"]) {
+    cursor: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAWRJREFUWEdjZBhgwDjA9jOMOgAjBNy8kv+DouXduycosXPmxE6ahNbgdcDOrXPAITBj7kYwXVPXgBIib59doEqI4AyBAXdAZ2sO2McGBgZguql9BkoITJoykyohgjMEBswBMG/5R1WAc0NDaThKSKRnV6P43NDIDMyfO2c61jKNUO7BmZAGnQOePIGUCz4+PljThLu7O0oI5GRngvlUCwG6OwA9LaREWoOFZGRkUNLE+i2HUXwuICAE5peVFlMWAoPOATP7CsBuev78OZiWlJQE0+Li4mB6/5GrYDo0PAZME1tSEixOYblhwBwAiwpYLQkrol++fIkSAiLShmB+Xk46mN68aQNK2sCVGwiGwKB1AMxhppYeYGZ9NaTu0NbWBtMPnn4jKjeQHQID5gBcLSX0NILuQKqlgQFzAEqSxsKBZVeY1PcPr8HMXdvm4o1motPAoHcAIQfikqdaCIw6YDQEyA0BALZD8CHBZD23AAAAAElFTkSuQmCC") 8 8, auto !important;
+  
+  a, button {
+    cursor: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAUBJREFUWEdjZCASmFi4/0dWeubETkYiteJVRrQhA+YAmMWnj+9A8YmppQeYT2lIEAyBUQeMhsCgDwH0TA7LFcRmW4pzAdUdgO5ymAW4ygGY+KNHj8BKg8PTwDQucfRyAyMEBswB6IkNl49gIQKTl5OTAwt9/PgRTPPz86PECro4egkKD4FB5wCYy108wlHiFOY9XD7GVfWhmwdLCzhDYNA7gNS2ANVDgOYOwGXB+i1HwVLv3n8G08mxkHYBDOCSJzkE6O4AmIW4Kh+Y/MGjl1BCINDHGsWtuOTRyxWMXDBkHHD52n2UELC31kMJAVzyVAsBmjuA2KggNhvCfA7LBUlppWCtONPAoHEApQ4h5HOY+WS3iAhFAdUcgB4Se3asxGo3LI5hkrjiHF0zwRAYNA5AdwihKIDJE+o7Eh0CtHIAAJDMujCuWKv2AAAAAElFTkSuQmCC") 16 8, auto !important;
+  }
+}
+```
+</details>
